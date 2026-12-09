@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drogaria Ideal | Idealizando a sua Saúde - Alto Taquari, MT</title>
+    <meta name="description" content="Drogaria Ideal em Alto Taquari, MT. Medicamentos, perfumaria, cosméticos, itens de higiene e atendimento farmacêutico humanizado com preços acessíveis.">
+    <meta name="keywords" content="Drogaria Ideal, farmácia em Alto Taquari, medicamentos, perfumaria, cosméticos, higiene pessoal, Alto Taquari MT">
+    <meta name="robots" content="index, follow">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Drogaria Ideal | Idealizando a sua Saúde">
+    <meta property="og:description" content="Medicamentos, cosméticos, perfumaria e atendimento humanizado em Alto Taquari - MT. Peça agora pelo WhatsApp!">
+    <meta property="og:url" content="https://drogariaidealitaquari.com.br">
+    <meta property="og:image" content="https://drogariaidealitaquari.com.br/img/1.jpeg">
+    <meta property="og:locale" content="pt_BR">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: {
+                            DEFAULT: '#D9252A',
+                            dark: '#B01B20',
+                            light: '#FDECEC',
+                        },
+                        secondary: {
+                            DEFAULT: '#2B3E50',
+                            light: '#F4F7FA',
+                        },
+                        accent: {
+                            DEFAULT: '#8BC34A',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-primary selection:text-white">
+
+    <header id="main-header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 glass-header">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <a href="#inicio" class="flex items-center gap-3 group">
+                    <div class="w-10 h-10 rounded-xl bg-primary flex items-center justify-center text-white shadow-md shadow-primary/30 group-hover:scale-105 transition-transform">
+                        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                        </svg>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="text-xs font-bold tracking-widest uppercase text-slate-500 leading-none">Drogaria</span>
+                        <span class="text-2xl font-extrabold text-primary tracking-tight leading-none mt-0.5">Ideal</span>
+                    </div>
+                </a>
+
+                <nav class="hidden md:flex items-center gap-8">
+                    <a href="#inicio" class="nav-link text-sm font-semibold text-slate-700 hover:text-primary transition-colors">Início</a>
+                    <a href="#sobre" class="nav-link text-sm font-semibold text-slate-700 hover:text-primary transition-colors">Sobre Nós</a>
+                    <a href="#servicos" class="nav-link text-sm font-semibold text-slate-700 hover:text-primary transition-colors">Serviços</a>
+                    <a href="#galeria" class="nav-link text-sm font-semibold text-slate-700 hover:text-primary transition-colors">Galeria</a>
+                    <a href="#contato" class="nav-link text-sm font-semibold text-slate-700 hover:text-primary transition-colors">Contato</a>
+                </nav>
+
+                <div class="hidden md:flex items-center">
+                    <a href="https://wa.me/5566996336340?text=Ol%C3%A1!%20Gostaria%20de%20fazer%20um%20pedido%20na%20Drogaria%20Ideal." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2.5 bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-bold px-5 py-2.5 rounded-full shadow-lg shadow-emerald-600/25 hover:-translate-y-0.5 transition-all duration-300">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+                        <span>Peça pelo WhatsApp</span>
+                    </a>
+                </div>
+
+                <button id="mobile-menu-btn" type="button" aria-label="Abrir menu" aria-expanded="false" class="md:hidden p-2.5 rounded-xl text-slate-700 hover:bg-primary/10 hover:text-primary transition-colors">
+                    <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                    <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden glass-panel border-t border-white/40 px-4 pt-3 pb-6 space-y-2 shadow-xl">
+            <a href="#inicio" class="mobile-nav-link block px-4 py-2.5 rounded-xl text-base font-semibold text-slate-700 hover:bg-primary/10 hover:text-primary transition-colors">Início</a>
+            <a href="#sobre" class="mobile-nav-link block px-4 py-2.5 rounded-xl text-base font-semibold text-slate-700 hover:bg-primary/10 hover:text-primary transition-colors">Sobre Nós</a>
+            <a href="#servicos" class="mobile-nav-link block px-4 py-2.5 rounded-xl text-base font-semibold text-slate-700 hover:bg-primary/10 hover:text-primary transition-colors">Serviços</a>
+            <a href="#galeria" class="mobile-nav-link block px-4 py-2.5 rounded-xl text-base font-semibold text-slate-700 hover:bg-primary/10 hover:text-primary transition-colors">Galeria</a>
+            <a href="#contato" class="mobile-nav-link block px-4 py-2.5 rounded-xl text-base font-semibold text-slate-700 hover:bg-primary/10 hover:text-primary transition-colors">Contato</a>
+            <div class="pt-3">
+                <a href="https://wa.me/5566996336340?text=Ol%C3%A1!%20Gostaria%20de%20fazer%20um%20pedido%20na%20Drogaria%20Ideal." target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2.5 w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-5 py-3 rounded-xl shadow-md transition-colors">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+                    <span>Peça pelo WhatsApp</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="inicio" class="relative min-h-screen flex items-center justify-center overflow-hidden pt-20">
+            <img src="img/1.jpeg" alt="Interior da Drogaria Ideal" class="absolute inset-0 w-full h-full object-cover object-center scale-105 animate-slow-zoom">
+            <div class="absolute inset-0 bg-gradient-to-br from-slate-950/85 via-slate-900/75 to-primary-dark/70"></div>
+
+            <div class="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <div class="glass-hero rounded-3xl p-8 sm:p-12 md:p-14 shadow-2xl reveal">
+                    <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/15 border border-white/25 text-white text-xs sm:text-sm font-semibold tracking-wide uppercase mb-6">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                        Alto Taquari - MT
+                    </span>
+                    <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold text-white tracking-tight leading-tight">
+                        Drogaria <span class="text-red-400">Ideal</span>
+                    </h1>
+                    <p class="mt-4 text-xl sm:text-2xl font-medium text-slate-200 max-w-2xl mx-auto">
+                        Idealizando a sua saúde e cuidando de você com confiança, proximidade e preços acessíveis.
+                    </p>
+                    <div class="mt-9 flex flex-col sm:flex-row items-center justify-center gap-4">
+                        <a href="https://wa.me/5566996336340?text=Ol%C3%A1!%20Gostaria%20de%20fazer%20um%20pedido%20na%20Drogaria%20Ideal." target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-primary hover:bg-primary-dark text-white font-bold text-base sm:text-lg px-8 py-4 rounded-full shadow-xl shadow-primary/40 hover:-translate-y-1 transition-all duration-300">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+                            <span>Faça seu Pedido</span>
+                        </a>
+                        <a href="#servicos" class="w-full sm:w-auto inline-flex items-center justify-center px-8 py-4 rounded-full bg-white/15 hover:bg-white/25 text-white border border-white/30 font-semibold text-base sm:text-lg backdrop-blur-md transition-all duration-300">
+                            Nossos Serviços
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="sobre" class="relative py-24 overflow-hidden">
+            <div class="ambient-blob bg-primary/15 w-96 h-96 -top-20 -left-20"></div>
+            <div class="ambient-blob bg-secondary/10 w-96 h-96 -bottom-20 -right-20"></div>
+
+            <div class="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center reveal">
+                <span class="inline-block text-xs font-bold tracking-widest uppercase text-primary bg-primary-light px-4 py-1.5 rounded-full mb-4">
+                    Quem Somos
+                </span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight mb-8">
+                    Sobre Nós
+                </h2>
+                <div class="glass-card rounded-3xl p-8 sm:p-12 shadow-xl space-y-5 text-slate-600 text-base sm:text-lg leading-relaxed">
+                    <p>
+                        Somos uma empresa dedicada ao cuidado com a saúde e ao bem-estar da população, oferecendo produtos farmacêuticos, cosméticos e itens de higiene com qualidade e preços acessíveis. A empresa atua no comércio varejista de medicamentos, sempre buscando atender seus clientes com responsabilidade, confiança e compromisso com a saúde.
+                    </p>
+                    <p>
+                        Nosso objetivo é facilitar o acesso da comunidade a produtos essenciais para o dia a dia, garantindo atendimento humanizado e orientado para as necessidades de cada cliente. Trabalhamos com medicamentos, produtos de perfumaria, higiene pessoal e outros itens relacionados ao cuidado e à qualidade de vida.
+                    </p>
+                    <p>
+                        Acreditamos que saúde deve ser acessível a todos. Por isso, buscamos constantemente oferecer um atendimento próximo, preços justos e um ambiente confiável para que nossos clientes encontrem tudo o que precisam em um só lugar.
+                    </p>
+                    <p class="font-medium text-slate-800">
+                        Com seriedade, transparência e dedicação, seguimos trabalhando para ser uma referência em atendimento farmacêutico e conveniência para a comunidade.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="servicos" class="relative py-24 bg-gradient-to-b from-slate-100/80 to-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-2xl mx-auto mb-16 reveal">
+                    <span class="inline-block text-xs font-bold tracking-widest uppercase text-primary bg-primary-light px-4 py-1.5 rounded-full mb-4">
+                        O Que Oferecemos
+                    </span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
+                        Nossos Serviços
+                    </h2>
+                    <p class="mt-4 text-slate-600 text-base sm:text-lg">
+                        Variedade completa e orientação dedicada para cuidar da sua saúde e do seu bem-estar todos os dias.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="glass-card rounded-3xl p-8 text-center shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 reveal">
+                        <div class="w-20 h-20 mx-auto mb-6 rounded-2xl bg-primary-light flex items-center justify-center">
+                            <svg class="w-12 h-12 text-primary-DEFAULT mx-auto mb-4" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"> <g fill="currentColor"> <path fill="none" d="M0 0H24V24H0z" /> <path d="M19 2v2h-2v3c1.657 0 3 1.343 3 3v11c0 .552-.448 1-1 1H5c-.552 0-1-.448-1-1V10c0-1.657 1.343-3 3-3V4H5V2h14zm-2 7H7c-.552 0-1 .448-1 1v10h12V10c0-.552-.448-1-1-1zm-4 2v2h2v2h-2.001L13 17h-2l-.001-2H9v-2h2v-2h2zm2-7H9v3h6V4z" /> </g> </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-3">Medicamentos</h3>
+                        <p class="text-slate-600 leading-relaxed">
+                            Amplo estoque de medicamentos de referência, genéricos e similares com procedência garantida e preços justos para o seu tratamento.
+                        </p>
+                    </div>
+
+                    <div class="glass-card rounded-3xl p-8 text-center shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 reveal" style="transition-delay: 100ms;">
+                        <div class="w-20 h-20 mx-auto mb-6 rounded-2xl bg-primary-light flex items-center justify-center">
+                            <svg class="w-12 h-12 text-primary-DEFAULT mx-auto mb-4" fill="currentColor" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 442 442" xml:space="preserve"> <g> <path d="M231.5,50.5c0-5.79-4.71-10.5-10.5-10.5c-5.79,0-10.5,4.71-10.5,10.5S215.21,61,221,61C226.79,61,231.5,56.29,231.5,50.5z" /> <path d="M346,163.682h-60V122c0-5.522-4.478-10-10-10h-10V10c0-5.523-4.478-10-10-10h-70c-5.523,0-10,4.477-10,10v102h-10 c-5.523,0-10,4.478-10,10v41.682H96c-11.028,0-20,8.972-20,20V422c0,11.028,8.972,20,20,20h250c11.028,0,20-8.972,20-20V183.682 C366,172.653,357.028,163.682,346,163.682z M196,20h50v92h-50V20z M96,422V183.682h70c5.523,0,10-4.477,10-10V132h35v71.682h-85 c-5.523,0-10,4.478-10,10V392c0,5.522,4.477,10,10,10h190c5.522,0,10-4.478,10-10v-60.892c0-5.522-4.478-10-10-10s-10,4.478-10,10 V382H136V223.682h75V352c0,5.522,4.477,10,10,10c5.523,0,10-4.478,10-10V223.682h75V297c0,5.522,4.478,10,10,10s10-4.478,10-10 v-83.318c0-5.522-4.478-10-10-10h-85V132h35v41.682c0,5.523,4.478,10,10,10h70L346.002,422H96z" /> </g> </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-3">Perfumaria e Higiene</h3>
+                        <p class="text-slate-600 leading-relaxed">
+                            Linha completa de cosméticos, cuidados pessoais, linha infantil, dermocosméticos e itens de higiene para toda a família.
+                        </p>
+                    </div>
+
+                    <div class="glass-card rounded-3xl p-8 text-center shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 reveal" style="transition-delay: 200ms;">
+                        <div class="w-20 h-20 mx-auto mb-6 rounded-2xl bg-primary-light flex items-center justify-center">
+                            <svg class="w-12 h-12 text-primary mx-auto mb-4" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="10" cy="6" r="4" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M19 2C19 2 21 3.2 21 6C21 8.8 19 10 19 10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                            <path d="M17 4C17 4 18 4.6 18 6C18 7.4 17 8 17 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                            <path d="M17.9975 18C18 17.8358 18 17.669 18 17.5C18 15.0147 14.4183 13 10 13C5.58172 13 2 15.0147 2 17.5C2 19.9853 2 22 10 22C12.231 22 13.8398 21.8433 15 21.5634" stroke="currentColor" stroke-width="1.em" stroke-linecap="round"/></svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-3">Atendimento Humanizado</h3>
+                        <p class="text-slate-600 leading-relaxed">
+                            Orientação farmacêutica atenciosa, sala de cuidados equipada e atendimento ágil tanto na loja física quanto pelo WhatsApp.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="galeria" class="py-24">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-2xl mx-auto mb-16 reveal">
+                    <span class="inline-block text-xs font-bold tracking-widest uppercase text-primary bg-primary-light px-4 py-1.5 rounded-full mb-4">
+                        Nossa Estrutura
+                    </span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
+                        Conheça a Drogaria Ideal
+                    </h2>
+                    <p class="mt-4 text-slate-600 text-base sm:text-lg">
+                        Um ambiente moderno, organizado e acolhedor preparado para receber você em Alto Taquari.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="group relative overflow-hidden rounded-3xl shadow-md glass-card p-2 reveal">
+                        <div class="overflow-hidden rounded-2xl aspect-[4/3]">
+                            <img src="img/1.jpeg" alt="Fachada da Drogaria Ideal" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        </div>
+                    </div>
+                    <div class="group relative overflow-hidden rounded-3xl shadow-md glass-card p-2 reveal" style="transition-delay: 80ms;">
+                        <div class="overflow-hidden rounded-2xl aspect-[4/3]">
+                            <img src="img/2.jpeg" alt="Balcão de atendimento e medicamentos" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        </div>
+                    </div>
+                    <div class="group relative overflow-hidden rounded-3xl shadow-md glass-card p-2 reveal" style="transition-delay: 160ms;">
+                        <div class="overflow-hidden rounded-2xl aspect-[4/3]">
+                            <img src="img/3.jpeg" alt="Seção de cosméticos e perfumaria" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        </div>
+                    </div>
+                    <div class="group relative overflow-hidden rounded-3xl shadow-md glass-card p-2 reveal">
+                        <div class="overflow-hidden rounded-2xl aspect-[4/3]">
+                            <img src="img/4.jpeg" alt="Corredores de higiene e cuidados infantis" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        </div>
+                    </div>
+                    <div class="group relative overflow-hidden rounded-3xl shadow-md glass-card p-2 reveal" style="transition-delay: 80ms;">
+                        <div class="overflow-hidden rounded-2xl aspect-[4/3]">
+                            <img src="img/5.jpeg" alt="Sala de atendimento farmacêutico" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        </div>
+                    </div>
+                    <div class="group relative overflow-hidden rounded-3xl shadow-md glass-card p-2 reveal" style="transition-delay: 160ms;">
+                        <div class="overflow-hidden rounded-2xl aspect-[4/3]">
+                            <img src="img/6.jpg" alt="Vista externa da esquina da Drogaria Ideal" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato" class="relative py-24 bg-gradient-to-t from-slate-100 to-white overflow-hidden">
+            <div class="ambient-blob bg-primary/10 w-80 h-80 top-10 right-10"></div>
+
+            <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-2xl mx-auto mb-16 reveal">
+                    <span class="inline-block text-xs font-bold tracking-widest uppercase text-primary bg-primary-light px-4 py-1.5 rounded-full mb-4">
+                        Onde Estamos
+                    </span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
+                        Contato e Localização
+                    </h2>
+                    <p class="mt-4 text-slate-600 text-base sm:text-lg">
+                        Visite nossa loja ou entre em contato pelos nossos canais oficiais.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-stretch">
+                    <div class="glass-card rounded-3xl p-8 sm:p-10 shadow-xl flex flex-col justify-between reveal">
+                        <div>
+                            <h3 class="text-2xl font-bold text-slate-900 mb-6 flex items-center gap-3">
+                                <span class="w-2.5 h-8 rounded-full bg-primary inline-block"></span>
+                                Informações Institucionais
+                            </h3>
+                            <dl class="space-y-4 text-sm sm:text-base">
+                                <div class="border-b border-slate-200/70 pb-3">
+                                    <dt class="text-xs font-bold uppercase tracking-wider text-slate-400">Nome Empresarial</dt>
+                                    <dd class="font-semibold text-slate-800 mt-0.5">DROGARIA IDEAL TAQUARI LTDA</dd>
+                                </div>
+                                <div class="border-b border-slate-200/70 pb-3">
+                                    <dt class="text-xs font-bold uppercase tracking-wider text-slate-400">CNPJ</dt>
+                                    <dd class="font-semibold text-slate-800 mt-0.5">49.927.995/0001-20</dd>
+                                </div>
+                                <div class="border-b border-slate-200/70 pb-3">
+                                    <dt class="text-xs font-bold uppercase tracking-wider text-slate-400">Logradouro, Número e Complemento</dt>
+                                    <dd class="font-semibold text-slate-800 mt-0.5">AV SARKIS SAMARA, 120</dd>
+                                </div>
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 border-b border-slate-200/70 pb-3">
+                                    <div>
+                                        <dt class="text-xs font-bold uppercase tracking-wider text-slate-400">Bairro/Distrito</dt>
+                                        <dd class="font-semibold text-slate-800 mt-0.5">PARQUE ALTO TAQUARI</dd>
+                                    </div>
+                                    <div>
+                                        <dt class="text-xs font-bold uppercase tracking-wider text-slate-400">Município - UF</dt>
+                                        <dd class="font-semibold text-slate-800 mt-0.5">ALTO TAQUARI - MT</dd>
+                                    </div>
+                                </div>
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 border-b border-slate-200/70 pb-3">
+                                    <div>
+                                        <dt class="text-xs font-bold uppercase tracking-wider text-slate-400">CEP</dt>
+                                        <dd class="font-semibold text-slate-800 mt-0.5">78.785-000</dd>
+                                    </div>
+                                    <div>
+                                        <dt class="text-xs font-bold uppercase tracking-wider text-slate-400">Telefone</dt>
+                                        <dd class="font-semibold text-slate-800 mt-0.5">
+                                            <a href="tel:+556699670600" class="hover:text-primary transition-colors">(66) 9967-0600</a>
+                                        </dd>
+                                    </div>
+                                </div>
+                                <div>
+                                    <dt class="text-xs font-bold uppercase tracking-wider text-slate-400">Endereço Eletrônico</dt>
+                                    <dd class="font-semibold text-slate-800 mt-0.5 break-all">
+                                        <a href="mailto:DROGARIAIDEALTAQUARI@HOTMAIL.COM" class="hover:text-primary transition-colors">DROGARIAIDEALTAQUARI@HOTMAIL.COM</a>
+                                    </dd>
+                                </div>
+                            </dl>
+                        </div>
+
+                        <div class="mt-8 pt-6 border-t border-slate-200/70">
+                            <a href="https://wa.me/5566996336340?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Drogaria%20Ideal." target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2.5 bg-primary hover:bg-primary-dark text-white font-bold px-6 py-3.5 rounded-2xl shadow-lg shadow-primary/25 transition-all duration-300">
+                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+                                <span>Falar no WhatsApp</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="glass-card rounded-3xl p-2 shadow-xl overflow-hidden flex reveal" style="transition-delay: 120ms;">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d237.36960083950046!2d-53.282880373299086!3d-17.84268412444734!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x937d03b0c15504eb%3A0xf422793b785db306!2sDrogaria%20Ideal!5e0!3m2!1spt-BR!2sbr!4v1796827618392!5m2!1spt-BR!2sbr" class="w-full h-[500px] lg:h-full min-h-[500px] rounded-2xl border-0" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-slate-900 text-slate-300 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
+                <div>
+                    <p class="text-white font-bold text-lg">DROGARIA IDEAL TAQUARI LTDA</p>
+                    <p class="text-sm text-slate-400 mt-1">CNPJ: 49.927.995/0001-20 &bull; Drogaria Ideal</p>
+                </div>
+
+                <div class="flex flex-col sm:flex-row items-center gap-4 sm:gap-8 text-sm">
+                    <button id="open-privacy-modal" type="button" class="text-slate-300 hover:text-white underline underline-offset-4 transition-colors">
+                        Política de Privacidade
+                    </button>
+                    <span class="text-slate-500">&copy; <span id="current-year">2026</span> Drogaria Ideal. Todos os direitos reservados.</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div id="privacy-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/60 backdrop-blur-sm">
+        <div class="glass-modal rounded-3xl max-w-2xl w-full max-h-[85vh] flex flex-col shadow-2xl overflow-hidden animate-modal-in">
+            <div class="flex items-center justify-between px-6 sm:px-8 py-5 border-b border-slate-200/70">
+                <h3 class="text-xl font-bold text-slate-900">Política de Privacidade</h3>
+                <button id="close-privacy-modal" type="button" aria-label="Fechar modal" class="p-2 rounded-xl text-slate-500 hover:text-primary hover:bg-primary/10 transition-colors">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+                    </svg>
+                </button>
+            </div>
+            <div class="p-6 sm:p-8 overflow-y-auto space-y-4 text-sm sm:text-base text-slate-600 leading-relaxed">
+                <p>
+                    A <strong>DROGARIA IDEAL TAQUARI LTDA</strong> (CNPJ 49.927.995/0001-20), doravante denominada <strong>Drogaria Ideal</strong>, respeita a sua privacidade e garante a transparência no acesso ao seu portal institucional.
+                </p>
+                <h4 class="font-bold text-slate-800 pt-2">1. Coleta de Dados Pessoais</h4>
+                <p>
+                    Este site possui caráter exclusivamente informativo e institucional. Não realizamos coleta automatizada de dados pessoais, não exigimos cadastro de usuários e não utilizamos formulários de armazenamento de informações sensíveis em nossos servidores.
+                </p>
+                <h4 class="font-bold text-slate-800 pt-2">2. Contato via Canais Externos</h4>
+                <p>
+                    Ao clicar nos botões de atendimento via WhatsApp, telefone ou e-mail, o usuário é direcionado voluntariamente às respectivas plataformas externas, sujeitas às suas próprias políticas de privacidade e termos de uso.
+                </p>
+                <h4 class="font-bold text-slate-800 pt-2">3. Cookies e Conteúdo de Terceiros</h4>
+                <p>
+                    Esta página incorpora recursos de terceiros, como o mapa interativo do Google Maps, para facilitar a localização do estabelecimento. Esses serviços podem utilizar cookies técnicos estritamente necessários para o seu funcionamento.
+                </p>
+                <h4 class="font-bold text-slate-800 pt-2">4. Contato</h4>
+                <p>
+                    Em caso de dúvidas sobre esta Política de Privacidade, entre em contato pelo e-mail <strong>DROGARIAIDEALTAQUARI@HOTMAIL.COM</strong> ou pelo telefone <strong>(66) 9967-0600</strong>.
+                </p>
+            </div>
+            <div class="px-6 sm:px-8 py-4 border-t border-slate-200/70 flex justify-end bg-white/50">
+                <button id="confirm-privacy-modal" type="button" class="px-6 py-2.5 rounded-xl bg-primary hover:bg-primary-dark text-white font-semibold text-sm transition-colors">
+                    Entendi
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
